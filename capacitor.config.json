@@ -1,0 +1,6 @@
+{
+  "appId": "com.realphone3d.app",
+  "appName": "REAL PHONE 3D",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
